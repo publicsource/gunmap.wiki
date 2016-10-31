@@ -39,3 +39,35 @@ Removed this point from map because couldn't geocode correctly:
                 "ACTOR_CT.": ""
             }
         },
+
+Removed 10/31/16 because it didnt' have a cross street:
+
+        {
+            "type": "Feature", 
+            "geometry": {
+                "type": "Point", 
+                "coordinates": [
+                    -79.866275, 
+                    40.415946
+                ]
+            }, 
+            "properties": {
+                "VICTIM_ID": "", 
+                "TYPE": "Non-fatal Shooting", 
+                "CCR": "11154392", 
+                "DATE": "8/14/11", 
+                "TIME": "", 
+                "HOUR": "2", 
+                "LOCATION": "Jefferson ST &", 
+                "CENSUS_TRACT": "", 
+                "NEIGHBORHOOD": "Central North Side", 
+                "ZONE": "1", 
+                "WEAPON": "", 
+                "weapon_type": "Firearm", 
+                "MOTIVE": "", 
+                "VICTIM_RACE": "", 
+                "VICTIM_SEX": "", 
+                "VICTIM_AGE": "", 
+                "ACTOR_CT.": ""
+            }
+        },
